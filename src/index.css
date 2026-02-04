@@ -1,0 +1,38 @@
+:root{
+  --bg: #0f1724;
+  --card: #0b1220;
+  --muted: #9aa4b2;
+  --accent: #60a5fa;
+  --text: #e6eef8;
+}
+
+*{box-sizing:border-box}
+html,body,#root{height:100%}
+body{
+  margin:0;
+  font-family:Inter,Segoe UI,Roboto,Arial,sans-serif;
+  background:linear-gradient(180deg,var(--bg),#09101a);
+  color:var(--text);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:24px;
+}
+.app{
+  width:720px;
+  max-width:96%;
+  background:var(--card);
+  padding:20px;
+  border-radius:10px;
+  box-shadow:0 6px 20px rgba(2,6,23,0.6);
+}
+.controls{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.controls label{display:flex;align-items:center;gap:8px;color:var(--muted)}
+.controls input[type="number"]{width:80px;padding:6px;border-radius:6px;border:1px solid #1f2a36;background:#081018;color:var(--text)}
+.buttons{display:flex;gap:8px;margin-left:8px}
+button{background:var(--accent);border:none;padding:8px 12px;border-radius:8px;color:#04233b;cursor:pointer;font-weight:600}
+button:disabled{opacity:0.5;cursor:not-allowed}
+.output{margin-top:16px}
+textarea{width:100%;padding:12px;border-radius:8px;border:1px solid #12202a;background:#071018;color:var(--text);resize:vertical}
+.attribution{margin-top:10px;color:var(--muted)}
+

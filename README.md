@@ -9,3 +9,4 @@ Quick start:
 3. npm run dev
 
 # random-string-app
+# random-string-app
